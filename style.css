@@ -481,3 +481,133 @@
                 padding-top: 6rem;
             }
         }
+
+/* Projetos adicionais e imagens da plataforma de normas aeronáuticas */
+.project-normas { height: auto; font-size: 1rem; }
+.project-normas h3 { margin-bottom: .75rem; }
+.project-normas p { margin: .7rem 0; }
+.project-meta { color: #555; font-size: .9em; }
+
+/* Projetos: descrição e mídia lado a lado em telas maiores */
+.projeto-grid.project-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    gap: 1.25rem;
+}
+.project-censo,
+.project-normas {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0;
+    padding: 1.5rem;
+    font-size: clamp(1rem, 1.2vw, 1.25rem);
+}
+.project-gif {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+.project-gif img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 32rem;
+    object-fit: contain;
+    border-radius: 16px;
+}
+.project-normas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 1.5rem;
+}
+.project-normas h3 { font-size: 1.25em; }
+.project-normas p { margin: .85rem 0; }
+@media (max-width: 768px) {
+    .projeto-grid.project-layout,
+    .project-normas { grid-template-columns: 1fr; }
+}
+
+/* Carrossel de imagens do projeto de normas */
+.project-normas { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.normas-carousel {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 2560 / 1356;
+    max-height: 32rem;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e7e9eb;
+    box-shadow: 0 3px 10px rgba(0,0,0,.18);
+}
+.carousel-image { display: block; width: 100%; height: 100%; object-fit: contain; }
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 1;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0,0,0,.68);
+    color: white;
+    font-size: 1.15rem;
+    cursor: pointer;
+    transition: background .2s, transform .2s;
+}
+.carousel-arrow:hover { background: #0077b5; transform: translateY(-50%) scale(1.06); }
+.carousel-prev { left: 12px; }
+.carousel-next { right: 12px; }
+.carousel-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: .65rem 1rem;
+    color: white;
+    text-align: center;
+    font-size: .9rem;
+    background: linear-gradient(transparent, rgba(0,0,0,.75));
+}
+@media (max-width: 768px) {
+    .project-normas { grid-template-columns: 1fr; }
+}
+
+/* Competências organizadas por área */
+.skills-detailed {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    align-items: stretch;
+}
+.skills-detailed .skill-item {
+    font-size: 1rem;
+    text-align: left;
+    padding: 1.4rem;
+}
+.skills-detailed .skill-item h3 {
+    margin-bottom: .9rem;
+    font-size: 1.15rem;
+}
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: .5rem;
+}
+.skill-tags span {
+    display: inline-block;
+    padding: .35rem .65rem;
+    border-radius: 6px;
+    background: #f2f3f4;
+    border: 1px solid #d9dcdf;
+    font-size: .88rem;
+}
+
+#habilidades {
+    padding-top: 2.5rem;
+}

@@ -12,10 +12,9 @@
         <div class="brand">Portfólio do Giovanni</div>
         <ul class="nav-links">
             <li><a href="#introducao">Início</a></li>
-            <li><a href="#curriculo">Currículo</a></li>
+            <li><a href="#curriculo">Formação</a></li>
             <li><a href="#projetos">Projetos</a></li>
             <li><a href="#habilidades">Habilidades</a></li>
-            <li><a href="#certificados">Certificados</a></li>
             <li><a href="#contato">Contato</a></li>
         </ul>
         <i class="menu-toggle fas fa-bars"></i>
@@ -32,34 +31,26 @@
     </section>
 
     <section id="curriculo">
-        <h2 class="formacao">Formação Acadêmica</h2>
+        <h2 class="formacao">Educação</h2>
     <div class="skills-container">
         <div class="skill-item">
-            <h3>Desenvolvimento de software multiplataforma</h3>
-            <p>FATEC | 2025-</p>
+            <h3>Tecnólogo em Desenvolvimento de Software Multiplataforma</h3>
+            <p>FATEC São José dos Campos | 2025–2028</p>
         </div>
         
-        <div class="skill-item">
-            <h3>Inglês</h3>
-            <p>Avançado</p>
-        </div>
     </div>
 
-    <div class="cv_div">
-        <h3 class="cv_title">Currículo</h3>
-        <a href="CV.pdf" download="CV.pdf" class="cv_">Baixar PDF</a>
-    </div>
     </section>
 
     <section id="projetos">
         <h2>Projetos Destacados</h2>
-        <div class="projeto-grid">
-            <div class="project-card">
-                <h3>API semestral: Site para consulta de gráficos de exportação dos municípios de São Paulo</h3>
-                <p><b>Tecnologias:</b> python, Flask, jupyter notebook, Collab, Pandas, HTML5, CSS3.</p>
-                <p><b>Desafios:</b> Pegar dados brutos de planilhas no site do Governo do Brasil, filtrá-los e apresentá-los de forma visualmente agradável.</p>
-                <p><b>Solução:</b> Usar Pandas para a raspagem de dados, bibliotecas python para construção de gráficos, flask para Back-end e conexão com Front-end, HTML e CSS para a construção do site </p>
-                <p><b>Participação:</b> Participei como parte do time de desevolvimento, minha principal contribuição foi a produção de gráficos de comparação de desempenho de municípios no Google Collab.</p>
+        <div class="projeto-grid project-layout"> 
+            <div class="project-card project-censo">
+                <h3>Análise do Censo 2022</h3>
+                <p><b>Tecnologias:</b> Python, Pandas, Flask, API REST, ETL e dashboard.</p>
+                <p><b>Desafios:</b> Tratar os microdados do Censo 2022 do IBGE e organizá-los para consulta em uma aplicação acessível.</p>
+                <p><b>Solução:</b> Utilizar Pandas no tratamento dos dados, Flask na API e tecnologias web na apresentação dos resultados em gráficos e filtros. </p>
+                <p><b>Participação:</b> Atuei no tratamento e na análise dos dados, contribuindo para gerar comparações entre municípios que alimentam a visualização do projeto.</p>
             </div>
 
             <div class="project-gif">
@@ -67,108 +58,58 @@
             </div>
         </div>
 
+        <article class="project-card project-normas">
+            <div class="normas-info">
+                <h3>Plataforma de Normas Aeronáuticas</h3>
+                <p class="project-meta">2º semestre · 2025<br>Equipe de 6 pessoas<br>Backend (TypeScript / Express)</p>
+                <p>Projeto acadêmico feito em parceria com uma empresa de engenharia aeroespacial. A equipe criou uma plataforma para reunir normas técnicas, facilitar a consulta de documentos e organizar solicitações de atualização.</p>
+                <p><b>Tecnologias:</b> TypeScript, Node.js e Express.</p>
+                <p><b>Minha participação:</b> Atuei no backend, colaborando na API, nas regras para cadastro e consulta de normas e no controle de permissões dos usuários.</p>
+            </div>
+            <div class="normas-carousel" aria-label="Galeria de telas do projeto">
+                <button class="carousel-arrow carousel-prev" type="button" aria-label="Imagem anterior">&#10094;</button>
+                <img class="carousel-image" src="imgs/akaer/login.webp" alt="Tela de login da plataforma">
+                <button class="carousel-arrow carousel-next" type="button" aria-label="Próxima imagem">&#10095;</button>
+                <div class="carousel-caption" aria-live="polite">Login · 1 de 5</div>
+            </div>
+        </article>
+
     </section>
 
     <section id="habilidades">
-        <h2>Habilidades</h2>
-        <div class="skills-container">
-            <div class="skill-item">
-                <h3>Front-end</h3>
-                <div class="tech-icons">
-                    <i class="fab fa-html5" title="HTML5"></i>
-                    <i class="fab fa-css3-alt" title="CSS3"></i>
-                    <i class="fab fa-js-square" title="JavaScript"></i>
-                </div>
-            </div>
+        <h2>Competências Técnicas</h2>
+        <div class="skills-container skills-detailed">
             <div class="skill-item">
                 <h3>Back-end</h3>
-                <div class="tech-icons">
-                    <i class="fab fa-node-js" title="Node.js"></i>
-                    <i class="fab fa-python" title="Python"></i>
-                    <i class="fas fa-database" title="MySQL/Database"></i>
+                <div class="skill-tags">
+                    <span>Java</span><span>Spring Boot</span><span>RabbitMQ</span><span>Microsserviços</span>
+                    <span>Python</span><span>Node.js</span><span>Express</span><span>Flask</span><span>TypeScript</span>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section id="certificados">
-        <h2>Certificados</h2>
-        <div class="certificacoes-grid">
-            <div class="certificado">
-                <h3>HTML, CSS e JavaScript Para Iniciantes</h3>
-                <p>Workover Academy</p>
+            <div class="skill-item">
+                <h3>Front-end</h3>
+                <div class="skill-tags">
+                    <span>React</span><span>Tailwind CSS</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
             </div>
-
-            <div class="certificado">
-                <h3>Python para Calouros</h3>
-                <p>Workover Academy</p>
+            <div class="skill-item">
+                <h3>Banco de Dados</h3>
+                <div class="skill-tags">
+                    <span>SQL</span><span>MySQL</span><span>Modelagem relacional</span><span>Consultas e otimização</span>
+                </div>
             </div>
-
-            <div class="certificado">
-                <h3>ReactJS-Básico</h3>
-                <p>Workover Academy</p>
+            <div class="skill-item">
+                <h3>Dados e Análise</h3>
+                <div class="skill-tags">
+                    <span>Pandas</span><span>ETL</span><span>Pipeline de dados</span>
+                </div>
             </div>
-
-            <div class="certificado">
-                <h3>HTML-5, CSS3 e Técnicas de SEO</h3>
-                <p>Workover Academy</p>
+            <div class="skill-item">
+                <h3>DevOps e Ferramentas</h3>
+                <div class="skill-tags">
+                    <span>Docker</span><span>Git</span><span>GitHub</span><span>Scrum</span><span>Kanban</span>
+                </div>
             </div>
-
-            <div class="certificado">
-                <h3>Node.JS e Lógica de Programação</h3>
-                <p>Workover Academy</p>
-            </div>
-
-            <div class="certificado">
-                <h3>MySQL e Modelagem DER: Principais conceitos e projeto aplicado</h3>
-                <p>Workover Academy</p>
-            </div>
-
-            <div class="certificado">
-                <h3>Cloud AWS</h3>
-                <p>Workover Academy</p>
-            </div>
-
-            <div class="certificado">
-                <h3>Estrutura de Dados</h3>
-                <p>Workover Academy</p>
-            </div>
-
-            <div class="certificado">
-                <h3>Scrum</h3>
-                <p>Workover Academy</p>
-            </div>
-
-            <div class="certificado">
-                <h3>Git GitHub</h3>
-                <p>Workover Academy</p>
-            </div>
-
-            <div class="certificado">
-                <h3>C#-Introdução a Programação Orientada a Objetos</h3>
-                <p>Workover Academy</p>
-            </div>
-            
-            <div class="certificado">
-                <h3>Banco de Dados Para Calouros</h3>
-                <p>Workover Academy</p>
-            </div>
-
-            <div class="certificado">
-                <h3>Curso Fundamentos da Linguagem Java</h3>
-                <p>Workover Academy</p>
-            </div>
-
-            <div class="certificado">
-                <h3>ASP.NET Core 5 - Criando API</h3>
-                <p>Workover Academy</p>
-            </div>
-
-            <div class="certificado">
-                <h3>Spring Boot e Angular - 2023</h3>
-                <p>Workover Academy</p>
-            </div>
-            
         </div>
     </section>
 
@@ -181,6 +122,26 @@
         </div>
     </footer>
     <script>
+        // Galeria do projeto de normas aeronáuticas
+        const imagensNormas = [
+            { src: 'imgs/akaer/login.webp', alt: 'Tela de login da plataforma', nome: 'Login' },
+            { src: 'imgs/akaer/home.webp', alt: 'Página inicial com histórico de normas', nome: 'Início' },
+            { src: 'imgs/akaer/normas.webp', alt: 'Cadastro e consulta de normas', nome: 'Normas' },
+            { src: 'imgs/akaer/usuarios.webp', alt: 'Gerenciamento de usuários e permissões', nome: 'Usuários' },
+            { src: 'imgs/akaer/notificacao.webp', alt: 'Solicitações e notificações', nome: 'Notificações' }
+        ];
+        let imagemAtual = 0;
+        const imagemCarrossel = document.querySelector('.carousel-image');
+        const legendaCarrossel = document.querySelector('.carousel-caption');
+        function mostrarImagem(indice) {
+            imagemAtual = (indice + imagensNormas.length) % imagensNormas.length;
+            imagemCarrossel.src = imagensNormas[imagemAtual].src;
+            imagemCarrossel.alt = imagensNormas[imagemAtual].alt;
+            legendaCarrossel.textContent = `${imagensNormas[imagemAtual].nome} · ${imagemAtual + 1} de ${imagensNormas.length}`;
+        }
+        document.querySelector('.carousel-prev').addEventListener('click', () => mostrarImagem(imagemAtual - 1));
+        document.querySelector('.carousel-next').addEventListener('click', () => mostrarImagem(imagemAtual + 1));
+
         // Menu Hamburguer
         const menuToggle = document.querySelector('.menu-toggle');
         const navLinks = document.querySelector('.nav-links');
